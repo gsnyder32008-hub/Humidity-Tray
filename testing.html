@@ -3,17 +3,20 @@
 <div class="toc"><a href="#self">Self-regulating</a><a href="#incubator">Maintains incubator environment</a><a href="#fep">Replicable: changing the FEP</a><a href="#sterile">Sterilizable</a><a href="#withstand">Withstands sterilization</a><a href="#time">Replicable: manufacturing time</a></div>
 
 <section id="self"><h2>Self-regulating</h2>
+<div class="card" style="margin:14px 0;border-left:6px solid #1b7f3b"><strong style="color:#1b7f3b">PASSED</strong> &middot; Target: relative humidity above 95%. Both manufactured trays stayed at 96&ndash;97%.</div>
 <p>The tray should hold its humidity by itself, with no one adjusting it. We tracked relative humidity inside each tray over six days with a humidity sensor in each one.</p>
 <div class="grid"><div class="card"><div class="stat">96&ndash;97%</div><p>Relative humidity in both manufactured trays through day 6</p></div><div class="card"><div class="stat">94% &rarr; 68%</div><p>Relative humidity in the current tray, day 1 to day 6</p></div></div>
 <figure><img src="humidity-graph.png" alt="Line graph of relative humidity versus day for two manufactured trays and the current tray"><figcaption>Relative humidity over time. Both manufactured trays stay near 96&ndash;97%; the current tray falls to 68%.</figcaption></figure>
 <div class="two" style="margin-top:20px"><figure><img src="hum_aditi.jpg" alt="Prototype tray with a TempPro sensor reading 96 percent humidity and 98.2 degrees F"><figcaption>Prototype tray (Aditi): 96% relative humidity at 98.2 &deg;F.</figcaption></figure><figure><img src="hum_nainika.jpg" alt="Control tray with a TempPro sensor reading 69 percent humidity and 98.2 degrees F"><figcaption>Control (Nainika): 69% relative humidity at 98.2 &deg;F.</figcaption></figure></div>
 <figure><img src="incubator.jpg" alt="Prototype trays stacked inside a benchtop CO2 incubator"><figcaption>Prototype trays inside a benchtop CO2 incubator.</figcaption></figure>
 <h3>Water loss</h3>
+<div class="card" style="margin:14px 0;border-left:6px solid #1b7f3b"><strong style="color:#1b7f3b">PASSED</strong> &middot; Target: under 43% water loss. The prototypes lost 4.22% and 3.7%.</div>
 <p>We also weighed the water in the reservoir before and after the test. The control lost 81.3% of its water, while both prototypes lost under 5%.</p>
 <div class="tw"><table style="min-width:0"><tr><th>Tray</th><th>Starting water (g)</th><th>Ending water (g)</th><th>Loss</th></tr><tr><td>Control (Nainika)</td><td>61.50</td><td>11.50</td><td>81.3%</td></tr><tr><td>Prototype (Brad)</td><td>238.38</td><td>228.31</td><td>4.22%</td></tr><tr><td>Prototype (Aditi)</td><td>233.28</td><td>224.54</td><td>3.7%</td></tr></table></div>
 </section>
 
 <section id="incubator"><h2>Ability to maintain the environment of an incubator</h2>
+<div class="card" style="margin:14px 0;border-left:6px solid #1b7f3b"><strong style="color:#1b7f3b">Temperature: PASSED</strong> &middot; Target: 37 &deg;C &plusmn; 0.67 &deg;C.</div><div class="card" style="margin:14px 0;border-left:6px solid #b26a00"><strong style="color:#b26a00">pH / CO<sub>2</sub>: INCONCLUSIVE</strong> &middot; Target: within &plusmn; 0.2 pH units of the control. The drops matched, but the meter&rsquo;s starting values were too far apart to trust.</div>
 <p>Cells need an incubator's conditions, including CO<sub>2</sub>, to reach the gel through the FEP window while humidity stays in. We can't afford a CO<sub>2</sub> sensor that reads up to 5%, so we used pH as a stand-in. CO<sub>2</sub> dissolves in water and forms carbonic acid, so if CO<sub>2</sub> is getting in, the pH of the water goes down.</p>
 <h3>What we did</h3>
 <p>We cut a small hole in the FEP, stuck the pH sensor into a cup of deionized water inside the tray, and sealed around the hole with silicone. That way the only gas getting into the tray was passing through the FEP filter. We ran the control tray the same way and left both in the incubator for 2 hours. The full test plan is in <a href="Technical_Memo_3.pdf">Technical Memo 3</a>.</p>
@@ -21,10 +24,11 @@
 <h3>Results</h3>
 <table style="min-width:0"><tr><th>Tray</th><th>Starting pH</th><th>Ending pH</th><th>Change</th></tr><tr><td>Manufactured tray</td><td>6.62</td><td>5.73</td><td>0.89</td></tr><tr><td>Control</td><td>5.62</td><td>4.77</td><td>0.85</td></tr></table>
 <p style="margin-top:14px">The water in the manufactured tray became more acidic by 0.89 pH units, almost the same as the control&rsquo;s 0.85. That drop is what dissolved CO<sub>2</sub> would cause, which suggests CO<sub>2</sub> passes through the FEP and into the tray. This matters because cells need CO<sub>2</sub> to keep the pH of their culture medium stable, and they need gas exchange for cellular respiration.</p>
-<p><strong>Caveat:</strong> the two trays started almost a full pH unit apart (6.62 vs 5.62) even after we recalibrated the meter, so we don&rsquo;t fully trust the absolute numbers. The similar size of the drop is encouraging, but we want to repeat this test before calling it a pass.</p>
+<p><strong>Caveat:</strong> the two trays started almost a full pH unit apart (6.62 vs 5.62) even after we recalibrated the meter, so we don&rsquo;t fully trust the absolute numbers. The similar size of the drop is encouraging, but we want to repeat this test before calling it a pass, so for now the result is inconclusive.</p>
 </section>
 
 <section id="fep"><h2>Replicable: changing the FEP</h2>
+<div class="card" style="margin:14px 0;border-left:6px solid #1b7f3b"><strong style="color:#1b7f3b">PASSED</strong> &middot; Target: under 15 minutes on average. Our average was 9:07.</div>
 <p>Anyone should be able to replace the FEP film the same way every time. These are the steps we wrote.</p>
 <ol class="steps"><li>Unscrew corner screws</li><li>Unscrew middle screws, then remaining</li><li>Replace FEP and poke holes (use plastic bag)</li><li>Screw corner screws</li><li>Screw middle screws, then remaining</li><li>Make sure tight</li><li>Cut leftover FEP</li></ol>
 <a class="btn" href="FEP_Filter_Instructions.pdf">Download the printable instructions (PDF)</a>
@@ -34,6 +38,7 @@
 </section>
 
 <section id="sterile"><h2>Sterilizable (bacteria)</h2>
+<div class="card" style="margin:14px 0;border-left:6px solid #1b7f3b"><strong style="color:#1b7f3b">PASSED</strong> &middot; Target: 0 colonies after 48 hours following alcohol and UV-C treatment.</div>
 <p>The tray has to be cleanable so that bacteria do not grow in it between uses.</p>
 <div class="card" style="margin:16px 0;border-left:6px solid var(--blue)"><strong>Result: sterilization worked.</strong><p style="margin-top:6px">Before sterilization, bacteria grew on plates from both the control and our manufactured tray. After sterilization, nothing grew on any plate.</p></div>
 <h3>What we did</h3>
@@ -42,6 +47,7 @@
 </section>
 
 <section id="withstand"><h2>Ability to withstand sterilization</h2>
+<div class="card" style="margin:14px 0;border-left:6px solid #1b7f3b"><strong style="color:#1b7f3b">PASSED</strong> &middot; Target: less than a 5% drop in relative humidity after 23 cycles.</div>
 <p>Dr. Shoulars&rsquo; lab sterilizes trays after every incubation period, about 23 times a year (365 days / 16-day incubation). The tray has to keep its humidity after a year of that.</p>
 <h3>What we did</h3>
 <p>We ran 23 sterilization cycles on two trays, one with isopropyl alcohol and one with UV-C.</p>
@@ -52,6 +58,7 @@
 </section>
 
 <section id="time"><h2>Replicable: manufacturing time</h2>
+<div class="card" style="margin:14px 0;border-left:6px solid #b3261e"><strong style="color:#b3261e">FAILED</strong> &middot; Target: under 90 minutes per tray. Our trays took 141 and 194 minutes.</div>
 <p>Another lab should be able to build the tray without special skill or much time. Our goal was to build one tray in <strong>under 90 minutes (1.5 hours)</strong>. We timed each step of building two trays. <strong>All step times in the table are in minutes.</strong></p>
 <div class="tw"><table style="min-width:0"><tr><th>Step (minutes)</th><th>Tray 2</th><th>Tray 3</th></tr><tr><td>Laser cut lid</td><td>10.00</td><td>30.42</td></tr><tr><td>Laser cut box</td><td>16.33</td><td>41.33</td></tr><tr><td>Laser cut handles</td><td>5.00</td><td>5.00</td></tr><tr><td>Laser cut tray holders</td><td>31.00</td><td>31.00</td></tr><tr><td>Peel acrylic</td><td>8.67</td><td>26.83</td></tr><tr><td>Wash / clean acrylic</td><td>20.00</td><td>25.00</td></tr><tr><td>Heat sink lid</td><td>24.60</td><td>12.90</td></tr><tr><td>Screw FEP</td><td>8.91</td><td>7.95</td></tr><tr><td>Glue tray together</td><td>5.00</td><td>3.00</td></tr><tr><td>Glue handles</td><td>3.61</td><td>3.67</td></tr><tr><td>Glue cell holders</td><td>6.00</td><td>5.00</td></tr><tr><td>Silicone tray</td><td>2.00</td><td>1.75</td></tr><tr class="tot"><td>Total (minutes)</td><td>141.12</td><td>193.85</td></tr><tr class="tot"><td>Total (hours)</td><td>2.35</td><td>3.23</td></tr></table></div>
 <div class="card" style="margin:16px 0;border-left:6px solid #b3261e"><strong>Result: we did not meet this goal.</strong><p style="margin-top:6px">Our goal was under 90 minutes. Tray 2 took 141.12 minutes (2.35 hours) and Tray 3 took 193.85 minutes (3.23 hours), so both were well over the goal.</p></div>
