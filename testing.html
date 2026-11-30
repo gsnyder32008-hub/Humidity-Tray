@@ -14,8 +14,14 @@
 </section>
 
 <section id="incubator"><h2>Ability to maintain the environment of an incubator</h2>
-<p>Cells need an incubator's conditions, including CO<sub>2</sub>, to reach the gel through the FEP window while humidity stays in.</p>
-<div class="pending"><strong>Results coming soon.</strong></div>
+<p>Cells need an incubator's conditions, including CO<sub>2</sub>, to reach the gel through the FEP window while humidity stays in. We can't afford a CO<sub>2</sub> sensor that reads up to 5%, so we used pH as a stand-in. CO<sub>2</sub> dissolves in water and forms carbonic acid, so if CO<sub>2</sub> is getting in, the pH of the water goes down.</p>
+<h3>What we did</h3>
+<p>We cut a small hole in the FEP, stuck the pH sensor into a cup of deionized water inside the tray, and sealed around the hole with silicone. That way the only gas getting into the tray was passing through the FEP filter. We ran the control tray the same way and left both in the incubator for 2 hours. The full test plan is in <a href="Technical_Memo_3.pdf">Technical Memo 3</a>.</p>
+<div class="two" style="margin-top:20px"><figure><img src="ph_setup.jpg" alt="pH meter standing in a cup of water on the tray inside the incubator"><figcaption>pH meter in the water sample inside the incubator.</figcaption></figure><figure><img src="ph_meter.jpg" alt="Close-up of the pH meter display inside the incubator"><figcaption>Close-up of the meter display.</figcaption></figure></div>
+<h3>Results</h3>
+<table style="min-width:0"><tr><th>Tray</th><th>Starting pH</th><th>Ending pH</th><th>Change</th></tr><tr><td>Manufactured tray</td><td>6.62</td><td>5.73</td><td>0.89</td></tr><tr><td>Control</td><td>5.62</td><td>4.77</td><td>0.85</td></tr></table>
+<p style="margin-top:14px">The water in the manufactured tray became more acidic by 0.89 pH units, almost the same as the control&rsquo;s 0.85. That drop is what dissolved CO<sub>2</sub> would cause, which suggests CO<sub>2</sub> passes through the FEP and into the tray. This matters because cells need CO<sub>2</sub> to keep the pH of their culture medium stable, and they need gas exchange for cellular respiration.</p>
+<p><strong>Caveat:</strong> the two trays started almost a full pH unit apart (6.62 vs 5.62) even after we recalibrated the meter, so we don&rsquo;t fully trust the absolute numbers. The similar size of the drop is encouraging, but we want to repeat this test before calling it a pass.</p>
 </section>
 
 <section id="fep"><h2>Replicable: changing the FEP</h2>
